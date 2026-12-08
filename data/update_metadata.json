@@ -1,9 +1,9 @@
 {
-    "updated_at": "2026-12-08T04:51:03.324610+05:30",
-    "updated_at_ist": "08 Dec 2026, 04:51 IST",
-    "commit_sha": "6ae4bd52f492309f6e4922d4a9cf35af44d39130",
-    "firms_records": 10574,
-    "india_records": 10574,
-    "industrial_fire_count": 31,
-    "high_risk_count": 10
+    "updated_at": "2026-12-08T16:49:52.327511+05:30",
+    "updated_at_ist": "08 Dec 2026, 16:49 IST",
+    "commit_sha": "0a469cfa93783da88bb9f507ab4bdcd893c770f2",
+    "firms_records": 10135,
+    "india_records": 10135,
+    "industrial_fire_count": 37,
+    "high_risk_count": 13
 }
